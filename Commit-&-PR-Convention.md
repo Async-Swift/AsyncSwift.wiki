@@ -1,7 +1,7 @@
 # Git Convention
 
 <aside>
-✅ PR Approve : **2명**
+✅ PR Approve : *1명*
 
 </aside>
 
