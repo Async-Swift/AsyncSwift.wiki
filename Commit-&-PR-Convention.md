@@ -21,9 +21,3 @@
 예시) [Type] 커밋메세지 `git commit -m "[Feat] 로그인 기능"`
 
 - Type과 메세지 사이에 공백 필수
-
-## Git Pull Request Message
-
----
-
-예시) [PR날짜] 브랜치명 >> 작업내용 `[2022.07.31] 애플 로그인 구현`
