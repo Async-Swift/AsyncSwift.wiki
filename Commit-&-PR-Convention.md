@@ -5,7 +5,7 @@
 
 </aside>
 
-## Git Commit Messaged
+## Git Commit & PR Messaged
 
 |Type|Subject|
 |-|-|
